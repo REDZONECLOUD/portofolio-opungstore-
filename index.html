@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Portfolio Website</title>
+
+  <style>
+    /* Tambahan styling supaya teks lebih rapi */
+    .home-content {
+      max-width: 650px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .home-content h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .home-content h3 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: #444; /* tetap netral */
+    }
+
+    .home-content p {
+      text-align: justify;
+      line-height: 1.8;
+      font-size: 1rem;
+      color: red; /* deskripsi merah */
+      margin-bottom: 15px;
+    }
+
+    /* Animasi gradasi merah-biru untuk kata penting */
+    .home-content strong {
+      background: linear-gradient(270deg, red, blue, red);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 5s ease infinite;
+      font-weight: bold;
+    }
+
+    /* Animasi gradasi bergerak untuk tombol */
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: linear-gradient(270deg, red, blue, red);
+      background-size: 400% 400%;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+      animation: gradientMove 5s ease infinite;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    /* Keyframes animasi gradien */
+    @keyframes gradientMove {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="#" class="logo">Portofolio Opung</a>
+    <div class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Skills</a>
+      <a href="#">Education</a>
+      <a href="#">Experience</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="home-img">
+      <img src="main.jpg" alt="Profile Picture">
+    </div>
+
+    <div class="home-content">
+      <h1>Hi, It's <span>Opung</span></h1>
+      <h3 class="typing-text">I'm a <span id="typing"></span></h3>
+
+      <p>
+        <strong>Selamat datang di portofolio saya!</strong><br>
+        Saya adalah seorang pengembang web dengan lebih dari <strong>3 tahun pengalaman</strong> 
+        dalam membangun aplikasi web yang menarik dan fungsional.
+      </p>
+
+      <p>
+        Saya memiliki keahlian dalam <strong>HTML, CSS, JavaScript</strong>, 
+        serta berbagai framework modern seperti <strong>React</strong> dan <strong>Node.js</strong>.  
+        Saya selalu berusaha untuk terus belajar hal baru, meningkatkan keterampilan, 
+        dan berkolaborasi dengan tim untuk menciptakan produk yang luar biasa.
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+
+      <a href="#" class="btn">Hire me</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
